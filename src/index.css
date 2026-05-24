@@ -1,0 +1,288 @@
+/* ==============================
+   Design Tokens — Aura & Gilded
+   "Modern Opulence"
+   ============================== */
+
+:root {
+  /* === Brand Colors === */
+  --emerald: #0d5e4a;
+  --emerald-dark: #0a3d2f;
+  --emerald-darker: #062b20;
+  --emerald-light: #1a7a62;
+  --emerald-lighter: #e8f4f0;
+  --emerald-glow: rgba(13, 94, 74, 0.25);
+
+  --charcoal: #1a1a2e;
+  --charcoal-light: #2a2a3e;
+  --charcoal-mid: #3a3a4e;
+  --charcoal-lighter: #e2e2e8;
+
+  --gold: #c9a84c;
+  --gold-light: #e8d48b;
+  --gold-dark: #a8882e;
+  --gold-darker: #8a7020;
+  --gold-lighter: #f5eec8;
+  --gold-bg: #fdfaf0;
+  --gold-glow: rgba(201, 168, 76, 0.3);
+
+  --cream: #faf8f5;
+  --cream-dark: #f0ece4;
+  --ivory: #fffff5;
+
+  /* Text */
+  --text: #2a2a3a;
+  --text-secondary: #6b6b7a;
+  --text-tertiary: #9a9aab;
+  --text-heading: #0a0a1a;
+  --text-on-dark: #f5f0e8;
+  --text-on-emerald: #f0faf5;
+  --text-on-gold: #2a2a0a;
+
+  /* Backgrounds */
+  --bg: #faf8f5;
+  --bg-card: #ffffff;
+  --bg-dark: #1a1a2e;
+
+  /* Borders */
+  --border: #e5e0d8;
+  --border-light: #f0ece4;
+  --border-emerald: #0d5e4a;
+  --border-gold: #c9a84c;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.1), 0 8px 20px rgba(0, 0, 0, 0.05);
+  --shadow-gold: 0 4px 20px rgba(201, 168, 76, 0.25);
+  --shadow-emerald: 0 4px 20px rgba(13, 94, 74, 0.2);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+
+  /* Radii */
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-xs: 8px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(201, 168, 76, 0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 80% 50%, rgba(13, 94, 74, 0.03) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 20% 70%, rgba(201, 168, 76, 0.02) 0%, transparent 50%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==============================
+   Reset
+   ============================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==============================
+   Typography
+   ============================== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: var(--font-display);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--emerald);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+a:hover {
+  color: var(--gold-dark);
+}
+
+/* ==============================
+   Form Elements
+   ============================== */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  background: none;
+}
+
+input, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* ==============================
+   Selection
+   ============================== */
+
+::selection {
+  background: rgba(201, 168, 76, 0.25);
+  color: var(--text-heading);
+}
+
+/* ==============================
+   Scrollbar
+   ============================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+  background-clip: content-box;
+}
+
+/* ==============================
+   Container
+   ============================== */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 16px;
+  }
+}
+
+/* ==============================
+   Keyframes
+   ============================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 8px rgba(201, 168, 76, 0.15); }
+  50% { box-shadow: 0 0 24px rgba(201, 168, 76, 0.3); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmerGold {
+  0% {
+    background-position: -100% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1) rotate(180deg); }
+}
